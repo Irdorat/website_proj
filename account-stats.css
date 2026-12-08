@@ -1,0 +1,1 @@
+.account-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.account-stats div{border-top:1px solid var(--line);padding-top:10px}.account-stats strong{display:block;font:600 28px 'Playfair Display';color:var(--rust)}.account-stats span{font-size:11px;color:#6c665d}@media(max-width:520px){.account-stats{grid-template-columns:repeat(2,1fr)}}
